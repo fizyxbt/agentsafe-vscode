@@ -1,0 +1,38 @@
+{
+  "name": "agentsafe-vscode",
+  "displayName": "Agentsafe",
+  "description": "Local AI coding-agent repository preflight checks for VS Code and Cursor.",
+  "version": "0.1.0",
+  "publisher": "agentsafe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fizyxbt/agentsafe-vscode"
+  },
+  "engines": {
+    "vscode": "^1.88.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:agentsafe.scanWorkspace"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "agentsafe.scanWorkspace",
+        "title": "Agentsafe: Scan Workspace",
+        "category": "Agentsafe"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node test/scanner.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+
